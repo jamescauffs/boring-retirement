@@ -160,7 +160,7 @@ HOW = """<section class="navy page-hero">
         <p class="lede">Most people finish in about a month.</p>
         <ol class="steps">
           <li><div><h3>Discovery</h3><p>We go through your household, your income sources, what your essentials cost and what worries you. I work from exact numbers, because the answer is only as good as they are.</p></div></li>
-          <li><div><h3>My recommendation</h3><p>I show you what I'd do and why, in writing: what it costs, how I'm paid, what it does to your taxes and what the contract says.</p></div></li>
+          <li><div><h3>The strategy</h3><p>I show you what I'd do and why, in writing: what it costs, how I'm paid, what it does to your taxes and what the contract says.</p></div></li>
           <li><div><h3>Your questions</h3><p>We go back through it together. Bring your spouse, your CPA or your most skeptical friend, and every objection you have. I answer all of them.</p></div></li>
           <li><div><h3>Your decision</h3><p>You give me a yes or a no. If it's yes, I handle the paperwork and stay on it until everything is in place.</p></div></li>
         </ol>

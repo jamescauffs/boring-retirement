@@ -622,8 +622,7 @@ CONTACT = """<section class="navy page-hero">
           <select id="savings" name="savings">
             <option value="">Choose one</option>
             <option>Under $500,000</option>
-            <option>$500,000 to $750,000</option>
-            <option>$750,000 to $1 million</option>
+            <option>$500,000 to $1 million</option>
             <option>$1 million to $2 million</option>
             <option>$2 million to $5 million</option>
             <option>More than $5 million</option>
