@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boringretirement.com/sitemap.xml
