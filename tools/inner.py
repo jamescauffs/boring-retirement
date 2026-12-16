@@ -248,7 +248,7 @@ _FORM = CONTACT[_form_start:_form_end]
 CONTACT = """<section class="navy page-hero">
   <div class="wrap">
     <h1>Have the least exciting conversation of your year.</h1>
-    <p class="lede">Tell me a little about your situation and I'll reply within one business day. No pitch.</p>
+    <p class="lede">Tell me a little about your situation and I'll reply within one business day. No pressure.</p>
   </div>
 </section>
 

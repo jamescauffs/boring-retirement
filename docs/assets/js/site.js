@@ -147,8 +147,19 @@
     note.hidden = false;
     note.focus();
   }
+  // Agreeing to calls and texts only makes sense with a number to call.
+  var consent = document.getElementById("consent");
+  var phone = document.getElementById("phone");
+  function syncPhone() {
+    phone.required = consent.checked;
+    phone.setCustomValidity(consent.checked && !phone.value.trim() ? "Add a phone number, or untick the calls and texts box." : "");
+  }
+  consent.addEventListener("change", syncPhone);
+  phone.addEventListener("input", syncPhone);
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+    syncPhone();
     if (!form.checkValidity()) {
       form.reportValidity();
       return;
@@ -158,12 +169,14 @@
       say("This form is not connected yet, so nothing was sent. For now, email james@boringretirement.com.");
       return;
     }
+    var payload = new FormData(form);
+    if (!consent.checked) payload.append("calls_texts_consent", "NOT given (box left empty). Reply by email only.");
     var button = form.querySelector("button[type=submit]");
     button.disabled = true;
     fetch(endpoint, {
       method: "POST",
       headers: { Accept: "application/json" },
-      body: new FormData(form)
+      body: payload
     })
       .then(function (response) {
         if (!response.ok) throw new Error("Request failed");

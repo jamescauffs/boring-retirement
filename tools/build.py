@@ -52,8 +52,10 @@ LAYOUT = """<!DOCTYPE html>
 <meta property="og:description" content="%%DESC%%">
 <meta property="og:image" content="https://boringretirement.com/assets/img/share.jpg">
 <meta name="theme-color" content="#132238">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -116,7 +118,7 @@ LAYOUT = """<!DOCTYPE html>
 CTA = """<section class="band navy cta">
   <div class="wrap">
     <h2 class="head wide">Have the least exciting conversation of your year.</h2>
-    <p class="lede">If you're within ten years of retiring, or already there, tell me a little about your situation. I'll ask questions, answer yours and tell you whether insurance has any place in it. No pitch.</p>
+    <p class="lede">If you're within ten years of retiring, or already there, tell me a little about your situation. I'll ask questions, answer yours and tell you whether insurance has any place in it. No pressure.</p>
     <div class="actions"><a class="btn" href="contact.html">Start a conversation</a></div>
     <p class="fine">Not on this website: a countdown timer, a couple on a sailboat, the word "secret" or a pop-up asking for your email.</p>
   </div>
@@ -635,10 +637,10 @@ CONTACT = """<section class="navy page-hero">
         <textarea id="message" name="message"></textarea>
       </div>
       <div class="consent">
-        <input type="checkbox" id="consent" name="consent" value="Agreed (box ticked)" required>
-        <input type="hidden" name="consent_wording" value="I agree that James Caufield of Boring Retirement may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the privacy policy.">
-        <label for="consent">I agree that James Caufield of Boring Retirement may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the <a href="privacy.html">privacy policy</a>.</label>
+        <input type="checkbox" id="consent" name="calls_texts_consent" value="AGREED (box ticked): I agree that James Caufield of Boring Retirement may call or text me about insurance products, including annuities, at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the privacy policy.">
+        <label for="consent"><span class="optional">Optional.</span> I agree that James Caufield of Boring Retirement may call or text me about insurance products, including annuities, at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the <a href="privacy.html">privacy policy</a>.</label>
       </div>
+      <p class="send-note">Sending this asks James Caufield of Boring Retirement to reply by email about insurance products, including annuities.</p>
       <div><button class="btn" type="submit">Send my message</button></div>
       <p class="form-note" id="form-note" role="status" tabindex="-1" hidden></p>
     </form>

@@ -2072,6 +2072,16 @@ main > .band:not(.navy) + .band:not(.navy) + .band:not(.navy) {
   margin-top: 1.5rem;
 }
 
+.send-note {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.consent .optional {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 /* Less motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
   .months-grid i {
