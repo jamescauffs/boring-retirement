@@ -137,7 +137,7 @@
   update();
 })();
 
-// Contact form. Set data-endpoint on the form to a form service URL to make it live.
+// Contact form. Messages go to the form service named in data-endpoint.
 (function () {
   var form = document.getElementById("contact-form");
   if (!form) return;
@@ -158,14 +158,12 @@
       say("This form is not connected yet, so nothing was sent. For now, email james@boringretirement.com.");
       return;
     }
-    var data = {};
-    new FormData(form).forEach(function (value, key) { data[key] = value; });
     var button = form.querySelector("button[type=submit]");
     button.disabled = true;
     fetch(endpoint, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(data)
+      headers: { Accept: "application/json" },
+      body: new FormData(form)
     })
       .then(function (response) {
         if (!response.ok) throw new Error("Request failed");

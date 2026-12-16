@@ -2053,6 +2053,15 @@ main > .band:not(.navy) + .band:not(.navy) + .band:not(.navy) {
   }
 }
 
+/* A box people never see; automated senders fill it in and get ignored */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* Less motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
   .months-grid i {

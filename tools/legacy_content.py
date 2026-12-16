@@ -715,7 +715,7 @@ PRIVACY = """<section class="navy page-hero">
 
       <h3>Who we share information with</h3>
       <ul>
-        <li>Service providers that run our email, phone, scheduling, website and client records, and only so they can provide those services to us.</li>
+        <li>Service providers that run our email, phone, scheduling, website and client records, and only so they can provide those services to us. Messages sent through the contact form are processed by Formspree, our form service.</li>
         <li>Insurance companies, when you decide to apply for a product.</li>
         <li>Regulators, courts or law enforcement, when the law requires it.</li>
       </ul>

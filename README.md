@@ -9,4 +9,4 @@ The `docs` folder is the live website for boringretirement.com. GitHub Pages ser
   - `site.base.css` is the stylesheet source.
   - `legacy_content.py` holds the library articles and the legal text.
 
-The contact form is not connected yet. Set `data-endpoint` on the form in `tools/build.py` to a form service address to make it send.
+The contact form sends through Formspree. The form's address is set on the `<form>` tag in `tools/build.py`.

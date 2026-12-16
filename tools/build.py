@@ -523,7 +523,9 @@ CONTACT = """<section class="navy page-hero">
 <section class="band">
   <div class="wrap">
     <p class="soft lead-in">We talk by phone or video, wherever you are.</p>
-    <form class="form" id="contact-form" data-endpoint="">
+    <form class="form" id="contact-form" action="https://formspree.io/f/mzegvkdk" method="POST" data-endpoint="https://formspree.io/f/mzegvkdk">
+      <input type="hidden" name="_subject" value="New message from boringretirement.com">
+      <p class="hp" aria-hidden="true"><label for="hp-field">Leave this box empty</label><input type="text" id="hp-field" name="_gotcha" tabindex="-1" autocomplete="off"></p>
       <div class="field-row">
         <div class="field">
           <label for="first-name">First name</label>
@@ -632,7 +634,8 @@ CONTACT = """<section class="navy page-hero">
         <textarea id="message" name="message"></textarea>
       </div>
       <div class="consent">
-        <input type="checkbox" id="consent" name="consent" value="yes" required>
+        <input type="checkbox" id="consent" name="consent" value="Agreed (box ticked)" required>
+        <input type="hidden" name="consent_wording" value="I agree that James Caufield of Boring Retirement, a licensed insurance agent, may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the privacy policy.">
         <label for="consent">I agree that James Caufield of Boring Retirement, a licensed insurance agent, may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the <a href="privacy.html">privacy policy</a>.</label>
       </div>
       <div><button class="btn" type="submit">Send my message</button></div>
