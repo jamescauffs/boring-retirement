@@ -2082,6 +2082,41 @@ main > .band:not(.navy) + .band:not(.navy) + .band:not(.navy) {
   color: var(--ink);
 }
 
+/* Book spines grow to fit their titles, so a long title can never stick out of a short book */
+.spines {
+  --shelf: clamp(13rem, 24vw, 19rem);
+  height: auto;
+  min-height: var(--shelf);
+}
+.spines a {
+  height: auto;
+  min-height: var(--shelf);
+}
+.spines a:nth-child(2) { height: auto; min-height: calc(var(--shelf) * 0.88); }
+.spines a:nth-child(3) { height: auto; min-height: calc(var(--shelf) * 0.95); }
+.spines a:nth-child(4) { height: auto; min-height: calc(var(--shelf) * 0.82); }
+.spines a:nth-child(5) { height: auto; min-height: calc(var(--shelf) * 0.92); }
+.spines a:nth-child(6) { height: auto; min-height: calc(var(--shelf) * 0.86); }
+
+@media (max-width: 23rem) {
+  .spines {
+    gap: 0.3rem;
+  }
+  .spines a {
+    padding: 0.9rem 0.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* The smallest phones: keep the four menu links on one line */
+@media (max-width: 23rem) {
+  .nav a {
+    font-size: 0.875rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
 /* Less motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
   .months-grid i {
