@@ -21,7 +21,7 @@ ABOUT = """<section class="navy page-hero">
     <div class="story-body">
       <p class="lede">I got my insurance license thinking it was my way into the world of finance.</p>
       <p>What I found at first was a corner of the industry built on recruiting and selling to anyone who would listen. It was transactional, and it wasn't what I had pictured. For years I stayed licensed but kept one foot out, writing a little business while I built a career in sales.</p>
-      <p>What pulled me back was retirement. I got the chance to work alongside people helping families with some of the biggest money decisions of their lives: how to protect what they had spent decades saving, and how to turn it into income. For the first time I could see <mark>the difference the work made for a real family</mark>, and I went all in.</p>
+      <p>What pulled me back was the retirement side of this business. I got the chance to work alongside people helping families with some of the biggest money decisions of their lives: how to protect what they had spent decades saving, and how to turn it into income. For the first time I could see <mark>the difference the work made for a real family</mark>, and I went all in.</p>
       <p>The more people I met, the more I noticed a pattern. Good, hardworking people were walking into retirement anxious, unsure whether their savings would last. Many had been handed a product when what they needed was <mark>a clear strategy and someone willing to explain it</mark>.</p>
       <p>That is why I work the way I do, and why I started writing things down in the <a href="library.html">library</a>. Decisions this big deserve honesty, patience and full transparency about how everything works, including how I'm paid.</p>
     </div>
@@ -157,12 +157,12 @@ HOW = """<section class="navy page-hero">
     <div class="story">
       <h2 class="story-head">Four conversations to decide. One a year after that.</h2>
       <div class="story-body">
-        <p class="lede">About a month, at your pace.</p>
+        <p class="lede">Most people finish in about a month.</p>
         <ol class="steps">
-          <li><div><h3>Discovery</h3><p>I ask about your household, your income sources, what your essentials cost and what worries you. Rough numbers are fine. No statements needed.</p></div></li>
+          <li><div><h3>Discovery</h3><p>We go through your household, your income sources, what your essentials cost and what worries you. I work from exact numbers, because the answer is only as good as they are.</p></div></li>
           <li><div><h3>My recommendation</h3><p>I show you what I'd do and why, in writing: what it costs, how I'm paid, what it does to your taxes and what the contract says.</p></div></li>
-          <li><div><h3>Your questions</h3><p>You take it home, read it and poke holes in it. Bring your spouse, your CPA or your most skeptical friend.</p></div></li>
-          <li><div><h3>Your decision</h3><p>Yes, no or not now. If it's yes, I handle the paperwork and stay in touch while everything is set up.</p></div></li>
+          <li><div><h3>Your questions</h3><p>We go back through it together. Bring your spouse, your CPA or your most skeptical friend, and every objection you have. I answer all of them.</p></div></li>
+          <li><div><h3>Your decision</h3><p>You give me a yes or a no. If it's yes, I handle the paperwork and stay on it until everything is in place.</p></div></li>
         </ol>
         <div class="callout after">
           <h3>After that, I'm still your agent.</h3>
@@ -255,18 +255,13 @@ CONTACT = """<section class="navy page-hero">
 <section class="band">
   <div class="wrap contact-grid">
     <div class="sheet">
-      <p class="soft lead-in">We talk by phone or video, wherever you are.</p>
       """ + _FORM + """
     </div>
     <aside class="swap">
-      <p class="who"><img src="assets/img/james-caufield-casual.jpg" alt="James Caufield" width="480" height="480"><span><strong>James Caufield</strong>Your message comes straight to me.</span></p>
-      <h2>What happens next</h2>
-      <ol class="next">
-        <li>I reply within one business day.</li>
-        <li>We talk by phone or video. Rough numbers are fine.</li>
-        <li>You decide what happens next, on your own schedule.</li>
-      </ol>
-      <p class="fine">Prefer email? Write to <a href="mailto:%%EMAIL%%">%%EMAIL%%</a>. Please don't send account statements or account numbers.</p>
+      <p class="who"><img src="assets/img/james-caufield-casual.jpg" alt="James Caufield" width="480" height="480"><span><strong>James Caufield</strong>Orlando, Florida</span></p>
+      <h2>Then we talk.</h2>
+      <p>I read every message myself. We set up a call by phone or video, and I'll ask for your real numbers. The more exact they are, the more useful I can be.</p>
+      <p class="fine">Prefer email? Write to <a href="mailto:%%EMAIL%%">%%EMAIL%%</a>. Please leave account numbers out of your message.</p>
     </aside>
   </div>
 </section>"""

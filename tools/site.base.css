@@ -2062,6 +2062,16 @@ main > .band:not(.navy) + .band:not(.navy) + .band:not(.navy) {
   overflow: hidden;
 }
 
+.contact-grid .swap > p:not(.who):not(.fine) {
+  margin-top: 0.875rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--on-navy);
+}
+.contact-grid .swap > .fine {
+  margin-top: 1.5rem;
+}
+
 /* Less motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
   .months-grid i {

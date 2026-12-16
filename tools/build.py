@@ -103,7 +103,7 @@ LAYOUT = """<!DOCTYPE html>
     <div class="disclosure">
       <p>Boring Retirement is a trade name of Faith Financial Solutions LLC. James Caufield, licensed insurance agent. Florida License W872105 · NPN 20381285. Insurance products only. Not investment, tax, or legal advice. Guarantees, if any, are based on the claims-paying ability of the issuing insurance company.</p>
       <p>Not affiliated with or endorsed by the Social Security Administration, Medicare or any government agency. The content on this site is educational and is not a recommendation to buy any product. By contacting us, you may be offered information about insurance products, including annuities.</p>
-      <p>© 2026 Faith Financial Solutions LLC. All rights reserved.</p>
+      <p>© 2026 Boring Retirement. All rights reserved.</p>
     </div>
     <p class="left-boring">This page intentionally left boring.</p>
   </div>
@@ -618,13 +618,15 @@ CONTACT = """<section class="navy page-hero">
       </div>
       <div class="field-row">
         <div class="field">
-          <label for="savings">Roughly how much have you saved?</label>
+          <label for="savings">How much have you saved for retirement?</label>
           <select id="savings" name="savings">
             <option value="">Choose one</option>
-            <option>Under $250,000</option>
-            <option>$250,000 to $500,000</option>
-            <option>$500,000 to $1 million</option>
-            <option>More than $1 million</option>
+            <option>Under $500,000</option>
+            <option>$500,000 to $750,000</option>
+            <option>$750,000 to $1 million</option>
+            <option>$1 million to $2 million</option>
+            <option>$2 million to $5 million</option>
+            <option>More than $5 million</option>
             <option>I'd rather not say</option>
           </select>
         </div>
@@ -635,8 +637,8 @@ CONTACT = """<section class="navy page-hero">
       </div>
       <div class="consent">
         <input type="checkbox" id="consent" name="consent" value="Agreed (box ticked)" required>
-        <input type="hidden" name="consent_wording" value="I agree that James Caufield of Boring Retirement, a licensed insurance agent, may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the privacy policy.">
-        <label for="consent">I agree that James Caufield of Boring Retirement, a licensed insurance agent, may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the <a href="privacy.html">privacy policy</a>.</label>
+        <input type="hidden" name="consent_wording" value="I agree that James Caufield of Boring Retirement may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the privacy policy.">
+        <label for="consent">I agree that James Caufield of Boring Retirement may contact me about insurance products, including annuities, by email, phone or text at the number I provided, including calls or texts placed with automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts. See the <a href="privacy.html">privacy policy</a>.</label>
       </div>
       <div><button class="btn" type="submit">Send my message</button></div>
       <p class="form-note" id="form-note" role="status" tabindex="-1" hidden></p>
