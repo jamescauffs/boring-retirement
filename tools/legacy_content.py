@@ -119,7 +119,6 @@ JOBS_ROWS = [
     ("Leave something behind", "Money meant for family or a cause, set up so it gets there.", "yes", "Sometimes"),
     ("Handle the later years", "Care costs later in life.", "yes", "Sometimes"),
     ("Stay within reach", "Cash for the roof, the car and the unplanned.", "no", "No"),
-    ("Grow for later", "Money you won't touch for a long time.", "no", "No"),
 ]
 JOBS_TABLE = """<figure class="figure">
   <div class="table-scroll">
@@ -410,7 +409,7 @@ HOW = """<section class="navy page-hero">
     <p class="rail">The jobs</p>
     <div class="stack-lg">
       <div class="stack prose">
-        <h2>Six jobs your money has in retirement</h2>
+        <h2>Five jobs your money has in retirement</h2>
         <p>Naming the jobs is the first step, and it usually takes one conversation. Only then does it make sense to ask which tool suits each one.</p>
       </div>
       %%JOBS%%

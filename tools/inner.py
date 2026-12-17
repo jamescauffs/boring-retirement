@@ -85,7 +85,7 @@ HOW = """<section class="navy page-hero">
       <p class="lede">I call the method Assets by Purpose. One pile of money can't pay the bills, last thirty years and cover a health surprise all at once. So each part of your savings gets one job.</p>
     </div>
     <div class="job-cloud" aria-hidden="true">
-      <span>Pay the bills</span><span>Look after a spouse</span><span>Leave something behind</span><span>Handle the later years</span><span>Stay within reach</span><span>Grow for later</span>
+      <span>Pay the bills</span><span>Look after a spouse</span><span>Leave something behind</span><span>Handle the later years</span><span>Stay within reach</span>
     </div>
   </div>
 </section>
@@ -93,7 +93,7 @@ HOW = """<section class="navy page-hero">
 <section class="band">
   <div class="wrap">
     <div class="story">
-      <h2 class="story-head">Six jobs your money has in retirement</h2>
+      <h2 class="story-head">Five jobs your money has in retirement</h2>
       <div class="story-body">
         <p class="lede">Naming the jobs is the first step, and it usually takes one conversation. <mark>Only then does it make sense to ask which tool suits each one.</mark></p>
       </div>
