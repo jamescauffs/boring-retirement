@@ -47,7 +47,7 @@ LAYOUT = """<!DOCTYPE html>
 <title>%%TITLE%%</title>
 %%SEARCH%%<meta name="description" content="%%DESC%%">
 <link rel="canonical" href="%%CANON%%">
-<meta property="og:type" content="website">
+%%ROBOTS%%%%LD%%<meta property="og:type" content="website">
 <meta property="og:title" content="%%TITLE%%">
 <meta property="og:description" content="%%DESC%%">
 <meta property="og:image" content="https://boringretirement.com/assets/img/share.jpg">
@@ -721,6 +721,29 @@ PAGES = [
 ]
 
 
+import json as _json
+
+_ORG = BASE + "#org"
+_JAMES = BASE + "about.html#james"
+_PLACE = {"@type": "PostalAddress", "addressLocality": "Orlando", "addressRegion": "FL", "addressCountry": "US"}
+STRUCTURED = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": "Boring Retirement",
+         "publisher": {"@id": _ORG}},
+        {"@type": "Organization", "@id": _ORG, "name": "Boring Retirement",
+         "legalName": "Faith Financial Solutions LLC", "url": BASE,
+         "logo": BASE + "assets/img/icon-192.png", "address": _PLACE,
+         "founder": {"@id": _JAMES},
+         "sameAs": ["https://www.facebook.com/Boringretirement/"]},
+        {"@type": "Person", "@id": _JAMES, "name": "James Caufield", "url": BASE + "about.html",
+         "image": BASE + "assets/img/james-caufield.jpg", "jobTitle": "Owner",
+         "worksFor": {"@id": _ORG}, "address": _PLACE},
+    ],
+}
+LD_TAG = '<script type="application/ld+json">' + _json.dumps(STRUCTURED, separators=(",", ":")) + "</script>\n"
+
+
 def render(name, title, desc, body, current):
     html = LAYOUT
     cur = ' aria-current="page"'
@@ -738,6 +761,8 @@ def render(name, title, desc, body, current):
     )
     html = html.replace("%%BODY%%", body)
     html = html.replace("%%SEARCH%%", SEARCH if (PREVIEW and name == "index.html") else "")
+    html = html.replace("%%LD%%", LD_TAG if name in ("index.html", "about.html") else "")
+    html = html.replace("%%ROBOTS%%", '<meta name="robots" content="noindex">\n' if name == "404.html" else "")
     html = html.replace("%%TITLE%%", title).replace("%%DESC%%", desc.replace('"', "&quot;"))
     html = html.replace("%%CANON%%", BASE + ("" if name == "index.html" else name))
     html = html.replace("%%EMAIL%%", EMAIL)
